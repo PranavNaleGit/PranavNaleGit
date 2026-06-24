@@ -21,5 +21,5 @@
 📫 Contact:
 
 * Email: pranavnale307@gmail.com
-* LinkedIn: https://www.linkedin.com/in/pranavnale-ai
+* LinkedIn: https://www.linkedin.com/in/pranavn-ai/
 
